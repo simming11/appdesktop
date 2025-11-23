@@ -1,0 +1,16 @@
+﻿FUN SYSTEM MONITOR - QUICK START
+
+How to use:
+1. Double click "FunSystemMonitor.exe"
+2. Wait a moment (first time may take 5-10 seconds)
+3. Enjoy!
+
+Things to try:
+- Click RAINBOW MODE button
+- Click BOOST SCORE button
+- Click ACHIEVEMENTS button
+- Watch the live charts
+- Try to unlock all achievements!
+
+Read full manual: README.txt
+Made with love by Antigravity AI
